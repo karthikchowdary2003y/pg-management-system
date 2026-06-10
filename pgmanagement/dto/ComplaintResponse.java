@@ -1,0 +1,17 @@
+package com.karthik.pgmanagement.dto;
+
+import lombok.Data;
+import java.time.LocalDateTime;
+
+@Data
+public class ComplaintResponse {
+
+    private Long id;
+    private String title;
+    private String description;
+    private String status;
+    private LocalDateTime createdAt;
+
+    private Long userId;
+
+}
